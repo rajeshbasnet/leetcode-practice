@@ -15,7 +15,7 @@ public class GroupAnagrams {
             group.computeIfAbsent(key, k -> new ArrayList<>()).add(str);
         }
 
-        return new ArrayList<>(group.values().parallelStream().toList());
+        return new ArrayList<>(group.values());
     }
 
     public static void main(String[] args) {
